@@ -98,7 +98,9 @@ PRODUCT_PACKAGES += \
     rfs_msm_mpss_hlos_symlink \
     rfs_msm_mpss_ramdumps_symlink \
     rfs_msm_mpss_readonly_dycnvbk_symlink \
+    rfs_msm_mpss_readonly_fsg_symlink \
     rfs_msm_mpss_readonly_firmware_symlink \
+    rfs_msm_mpss_readonly_vendor_fsg_symlink \
     rfs_msm_mpss_readonly_vendor_firmware_symlink \
     rfs_msm_mpss_readwrite_symlink \
     rfs_msm_mpss_shared_symlink

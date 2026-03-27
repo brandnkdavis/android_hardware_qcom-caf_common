@@ -607,6 +607,13 @@ install_symlink {
 }
 
 install_symlink {
+    name: "rfs_msm_mpss_readonly_fsg_symlink",
+    vendor: true,
+    installed_location: "rfs/msm/mpss/readonly/fsg",
+    symlink_target: "/fsg",
+}
+
+install_symlink {
     name: "rfs_msm_mpss_readonly_dycnvbk_symlink",
     vendor: true,
     installed_location: "rfs/msm/mpss/readonly/dycnvbk",
@@ -623,6 +630,13 @@ install_symlink {
         "modem_firmware": "/vendor/modem_firmware",
         default: "/vendor/firmware_mnt",
     }),
+}
+
+install_symlink {
+    name: "rfs_msm_mpss_readonly_vendor_fsg_symlink",
+    vendor: true,
+    installed_location: "rfs/msm/mpss/readonly/vendor/fsg",
+    symlink_target: "/vendor/fsg",
 }
 
 install_symlink {
